@@ -77,12 +77,3 @@ cues, explanations that the format cannot carry.
 | BPM ×2 / ÷2 correction | ~0.3 s (reuses cached features) |
 | Tests | 115 passing |
 
-The fixture is synthetic and these numbers will not survive contact with real
-music. `docs/EVALUATION.md` explains how to find out what they really are.
-
-## Documentation
-
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) - components, data flow, why the seams are where they are
-- [`docs/ALGORITHMS.md`](docs/ALGORITHMS.md) - every detector, and the bugs that shaped them
-- [`docs/EVALUATION.md`](docs/EVALUATION.md) - how to tell whether the recommendations are good
-- [`docs/ROADMAP.md`](docs/ROADMAP.md) - MVP - intermediate - advanced, and what to cut
